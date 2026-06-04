@@ -1,0 +1,319 @@
+{
+    "version": "0.4",
+    "title": "Gallery",
+    "type": "page",
+    "metadata": {
+        "template_type": "single-page",
+        "include_in_zip": "1",
+        "elementor_pro_required": "1",
+        "wp_page_template": "elementor_header_footer"
+    },
+    "content": [
+        {
+            "id": "198ab969",
+            "settings": {
+                "gap": "no",
+                "overflow": "hidden",
+                "background_background": "classic",
+                "background_image": {
+                    "url": "https:\/\/templatekits.themewarrior.com\/weddingday\/wp-content\/uploads\/sites\/15\/2021\/01\/hero-gallery.png",
+                    "id": "234"
+                },
+                "background_xpos": {
+                    "unit": "px",
+                    "size": "-430",
+                    "sizes": []
+                },
+                "background_repeat": "no-repeat",
+                "background_bg_width": {
+                    "unit": "px",
+                    "size": "1",
+                    "sizes": []
+                },
+                "background_overlay_background": "classic",
+                "background_overlay_opacity": {
+                    "unit": "px",
+                    "size": "0.2",
+                    "sizes": []
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "98",
+                    "right": "0",
+                    "bottom": "70",
+                    "left": "0",
+                    "isLinked": ""
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "50",
+                    "right": "0",
+                    "bottom": "50",
+                    "left": "0",
+                    "isLinked": ""
+                },
+                "__globals__": {
+                    "background_overlay_color": "globals\/colors?id=42580d6"
+                },
+                "_title": "Section: Hero Gallery"
+            },
+            "elements": [
+                {
+                    "id": "4b8b6f46",
+                    "settings": {
+                        "_column_size": "100"
+                    },
+                    "elements": [
+                        {
+                            "id": "3c7dad4d",
+                            "settings": {
+                                "title": "Captured Moments",
+                                "align": "center",
+                                "__globals__": {
+                                    "title_color": "globals\/colors?id=secondary",
+                                    "typography_typography": "globals\/typography?id=f3c117f"
+                                },
+                                "header_size": "h1",
+                                "_animation": "zoomInUp"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "c1629c6",
+                            "settings": {
+                                "image": {
+                                    "url": "https:\/\/templatekits.themewarrior.com\/weddingday\/wp-content\/uploads\/sites\/15\/2021\/01\/devider-1.png",
+                                    "id": "40"
+                                },
+                                "align": "center",
+                                "width": {
+                                    "unit": "px",
+                                    "size": "175",
+                                    "sizes": []
+                                },
+                                "_padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": ""
+                                },
+                                "_padding_tablet": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": ""
+                                },
+                                "_padding_mobile": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": ""
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "6ed54ba8",
+                            "settings": {
+                                "editor": "<p>Discere similique in nec, quaeque quaerendum necessitatibus<\/p>",
+                                "align": "center",
+                                "__globals__": {
+                                    "typography_typography": "globals\/typography?id=998a612"
+                                },
+                                "_animation": "fadeInUp"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "text-editor",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": "",
+                    "elType": "column"
+                }
+            ],
+            "isInner": "",
+            "elType": "section"
+        },
+        {
+            "id": "3f888a0a",
+            "settings": {
+                "padding": {
+                    "unit": "px",
+                    "top": "99",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": ""
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "50",
+                    "right": "0",
+                    "bottom": "0",
+                    "left": "0",
+                    "isLinked": ""
+                },
+                "_title": "Section: Gallery",
+                "gap": "no"
+            },
+            "elements": [
+                {
+                    "id": "339d04d5",
+                    "settings": {
+                        "_column_size": "100"
+                    },
+                    "elements": [
+                        {
+                            "id": "4bb5c7ee",
+                            "settings": {
+                                "gallery": [
+                                    {
+                                        "id": "343",
+                                        "url": "https:\/\/templatekits.themewarrior.com\/weddingday\/wp-content\/uploads\/sites\/15\/2021\/01\/gallery-1.jpg"
+                                    },
+                                    {
+                                        "id": "346",
+                                        "url": "https:\/\/templatekits.themewarrior.com\/weddingday\/wp-content\/uploads\/sites\/15\/2021\/01\/gallery-2.jpg"
+                                    },
+                                    {
+                                        "id": "345",
+                                        "url": "https:\/\/templatekits.themewarrior.com\/weddingday\/wp-content\/uploads\/sites\/15\/2021\/01\/gallery-3.jpg"
+                                    },
+                                    {
+                                        "id": "344",
+                                        "url": "https:\/\/templatekits.themewarrior.com\/weddingday\/wp-content\/uploads\/sites\/15\/2021\/01\/gallery-4.jpg"
+                                    },
+                                    {
+                                        "id": "210",
+                                        "url": "https:\/\/templatekits.themewarrior.com\/weddingday\/wp-content\/uploads\/sites\/15\/2021\/01\/gallery-5.jpg"
+                                    },
+                                    {
+                                        "id": "211",
+                                        "url": "https:\/\/templatekits.themewarrior.com\/weddingday\/wp-content\/uploads\/sites\/15\/2021\/01\/gallery-6.jpg"
+                                    },
+                                    {
+                                        "id": "212",
+                                        "url": "https:\/\/templatekits.themewarrior.com\/weddingday\/wp-content\/uploads\/sites\/15\/2021\/01\/gallery-7.jpg"
+                                    },
+                                    {
+                                        "id": "213",
+                                        "url": "https:\/\/templatekits.themewarrior.com\/weddingday\/wp-content\/uploads\/sites\/15\/2021\/01\/gallery-8.jpg"
+                                    }
+                                ],
+                                "galleries": [
+                                    {
+                                        "gallery_title": "New Gallery",
+                                        "_id": "7169783"
+                                    }
+                                ],
+                                "gallery_layout": "masonry",
+                                "columns": "2",
+                                "columns_mobile": "2",
+                                "gap": {
+                                    "unit": "px",
+                                    "size": "30",
+                                    "sizes": []
+                                },
+                                "gap_tablet": {
+                                    "unit": "px",
+                                    "size": "20",
+                                    "sizes": []
+                                },
+                                "thumbnail_image_size": "full",
+                                "show_all_galleries_label": "All",
+                                "_padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "160",
+                                    "left": "0",
+                                    "isLinked": ""
+                                },
+                                "_padding_tablet": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "80",
+                                    "left": "0",
+                                    "isLinked": ""
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "gallery",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "7db1969c",
+                            "settings": {
+                                "text": "RSVP Now",
+                                "selected_icon": {
+                                    "value": "far fa-bookmark",
+                                    "library": "fa-regular"
+                                },
+                                "border_radius": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": "1"
+                                },
+                                "__globals__": {
+                                    "background_color": "globals\/colors?id=primary",
+                                    "button_background_hover_color": "globals\/colors?id=42580d6",
+                                    "hover_color": "globals\/colors?id=accent",
+                                    "typography_typography": "globals\/typography?id=47cde23"
+                                },
+                                "align": "center",
+                                "_margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "-20",
+                                    "left": "0",
+                                    "isLinked": ""
+                                },
+                                "_margin_tablet": {
+                                    "unit": "px",
+                                    "top": "-19",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": ""
+                                },
+                                "icon_indent": {
+                                    "unit": "px",
+                                    "size": "7",
+                                    "sizes": []
+                                },
+                                "_z_index": "4"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "button",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": "",
+                    "elType": "column"
+                }
+            ],
+            "isInner": "",
+            "elType": "section"
+        }
+    ]
+}
